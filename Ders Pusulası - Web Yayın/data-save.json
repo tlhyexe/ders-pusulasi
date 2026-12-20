@@ -1,0 +1,14 @@
+{
+  "subjects": [],
+  "weeks": [
+    {
+      "id": "publish-week-1",
+      "name": "1. Hafta",
+      "start": "",
+      "end": "",
+      "entries": {}
+    }
+  ],
+  "selected": "publish-week-1",
+  "examResults": []
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-single/
+release/
+*.log
+*.tmp
+.env
+.env.*
+data.json
+ders-pusulasi-data.json
+ders-pusulasi-yedek.json
