@@ -31,15 +31,6 @@ npm.cmd run dev
 
 Open the local address printed in the terminal. `npm.cmd` works in PowerShell when its script execution policy prevents the `npm.ps1` command from running.
 
-## Build for GitHub Pages
-
-```powershell
-npm.cmd install
-npm.cmd run build:web
-```
-
-The command creates `docs/index.html`. In the GitHub repository settings, enable Pages and publish from the `main` branch using the `/docs` folder.
-
 ## Data and privacy
 
 When started with `Baslat.cmd`, study data is saved to the local `data.json` file. The file is ignored by Git so personal records are not accidentally included in a repository. `data-save.json` is only an empty starter template used when `data.json` does not exist yet.
@@ -76,15 +67,6 @@ npm.cmd run dev
 ```
 
 Terminalde yazan yerel adresi tarayıcıda aç. PowerShell, `npm.ps1` komutunu çalıştırma ilkesini engelliyorsa `npm.cmd` kullanılabilir.
-
-### GitHub Pages için hazırlama
-
-```powershell
-npm.cmd install
-npm.cmd run build:web
-```
-
-Komut, `docs/index.html` dosyasını oluşturur. GitHub depo ayarlarından Pages özelliğini açıp `main` dalındaki `/docs` klasörünü yayın kaynağı olarak seç.
 
 ### Veri ve gizlilik
 
